@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://stock-market-dashboard-b.onrender.com/api' || '/api',
   headers: {
     'Content-Type': 'application/json'
   }

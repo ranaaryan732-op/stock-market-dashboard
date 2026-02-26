@@ -16,7 +16,14 @@ const app = express();
 app.use(express.json());
 
 // Enable CORS
-app.use(cors());
+app.use(cors({
+  origin: [
+    'http://localhost:3000',
+    'https://stock-market-dashboard-d8df.onrender.com'
+  ],
+  credentials: true
+}));
+
 
 // Mount routers
 app.use('/api/auth', require('./routes/authRoutes'));
